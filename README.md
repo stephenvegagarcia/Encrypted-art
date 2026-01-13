@@ -1,0 +1,2 @@
+# Encrypted-art
+[![Codacy Badge](https://api.codacy.com/project/badge/Grade/502daa8b3e764422ba4aaa0dfbc85f93)](https://app.codacy.com/gh/stephenvegagarcia/Encrypted-art?utm_source=github.com&utm_medium=referral&utm_content=stephenvegagarcia/Encrypted-art&utm_campaign=Badge_Grade)
